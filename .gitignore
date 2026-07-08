@@ -1,8 +1,0 @@
-/node_modules
-/dist
-/docs
-
-.env
-.DS_Store
-*.log
-.angular/cache
