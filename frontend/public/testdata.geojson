@@ -1,0 +1,47 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "categorie": "kruispunt",
+        "beschrijving": "Lang wachten als fietser"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.7142845,
+          50.8738305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "categorie": "kruispunt",
+        "beschrijving": "Veel lawaait"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.7070699,
+          50.8824773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "categorie": "kruispunt",
+        "beschrijving": "Onlogisch voor fietsers"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.6905525,
+          50.8720072
+        ]
+      }
+    }
+  ]
+}
